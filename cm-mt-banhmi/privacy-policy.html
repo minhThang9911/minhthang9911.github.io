@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiệm Bánh Mì – Giới Thiệu, Mô Tả Google Play &amp; Chính Sách Bảo Mật</title>
+  <meta name="description" content="Trang chính thức giới thiệu trò chơi Tiệm Bánh Mì (cm.mt.banhmi), mô tả chuẩn Google Play Store (VI/EN), danh sách quyền ứng dụng &amp; SDK bên thứ ba và Chính sách bảo mật.">
+
+  <!-- Google Fonts: Baloo 2 & Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-page-top: #F2F7EB;
+      --bg-page-bottom: #E7F0DC;
+      --bg-card: #FFFDF6;
+      --bg-card-alt: #FBF6EA;
+      --bg-hero-banner: #EEF5E6;
+      --text-main: #24402E;
+      --text-body: #36503F;
+      --text-muted: #5F7566;
+      --primary: #D9412B;
+      --primary-hover: #B8311E;
+      --primary-light: #FDECE9;
+      --primary-border: #F5C3BB;
+      --herb: #3E9B4F;
+      --herb-light: #E9F6EB;
+      --herb-border: #C4E6CA;
+      --crust: #C97F1C;
+      --crust-light: #FEF4DF;
+      --crust-border: #F2D8A3;
+      --border-soft: #E5D4B7;
+      --border-card: #DFC9A4;
+      --shadow-sm: 0 4px 12px rgba(36, 64, 46, 0.05);
+      --shadow-card: 0 12px 30px rgba(36, 64, 46, 0.08);
+      --shadow-hero: 0 20px 44px rgba(36, 64, 46, 0.12);
+      --radius-xl: 26px;
+      --radius-lg: 18px;
+      --radius-md: 13px;
+      --radius-sm: 8px;
+      --container-max: 900px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-page-top) 0%, var(--bg-page-bottom) 100%);
+      color: var(--text-body);
+      line-height: 1.72;
+      font-size: 16px;
+      padding: 24px 16px 72px;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Baloo 2', 'Nunito', sans-serif;
+    }
+
+    /* Top Bar */
+    .top-badge-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--herb-border);
+      box-shadow: var(--shadow-sm);
+      color: var(--herb);
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--herb);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      50% { transform: scale(1.22); opacity: 1; }
+      100% { transform: scale(0.95); opacity: 0.75; }
+    }
+
+    .version-tag {
+      color: var(--text-muted);
+      font-weight: 700;
+      background: rgba(255, 253, 246, 0.75);
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+    }
+
+    /* Hero Section */
+    .hero-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      border: 2px solid var(--border-card);
+      box-shadow: var(--shadow-hero);
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+
+    .hero-banner-wrap {
+      position: relative;
+      width: 100%;
+      background: var(--bg-hero-banner);
+      border-bottom: 2px solid var(--border-soft);
+      overflow: hidden;
+    }
+
+    .hero-banner-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      aspect-ratio: 1024 / 500;
+      object-fit: cover;
+      object-position: left center;
+    }
+
+    .hero-content {
+      padding: 26px 32px 34px;
+      position: relative;
+    }
+
+    .app-identity {
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+      margin-top: -46px;
+      margin-bottom: 18px;
+    }
+
+    .app-icon-img {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      box-shadow: 0 10px 26px rgba(36, 64, 46, 0.22);
+      border: 5px solid var(--bg-card);
+      background: var(--crust-light);
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+
+    .app-meta {
+      flex: 1;
+      min-width: 0;
+      padding-top: 56px;
+    }
+
+    .app-title {
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .app-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .app-package {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      padding: 3px 10px;
+      border-radius: var(--radius-sm);
+    }
+
+    .app-dev-chip {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--crust);
+      background: var(--crust-light);
+      border: 1px solid var(--crust-border);
+      padding: 3px 10px;
+      border-radius: var(--radius-sm);
+    }
+
+    .app-lead {
+      color: var(--text-body);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      color: var(--text-main);
+    }
+
+    .badge.chili {
+      background: var(--primary-light);
+      color: var(--primary-hover);
+      border-color: var(--primary-border);
+    }
+
+    .badge.herb {
+      background: var(--herb-light);
+      color: #2E7D3C;
+      border-color: var(--herb-border);
+    }
+
+    .badge.crust {
+      background: var(--crust-light);
+      color: #965B0E;
+      border-color: var(--crust-border);
+    }
+
+    /* Quick Nav */
+    .quick-nav {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-card);
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quick-nav-title {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .quick-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .quick-nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+
+    .quick-nav-links a:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* Cards & Typography */
+    .section-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-card);
+      box-shadow: var(--shadow-card);
+      padding: 30px 32px;
+      margin-bottom: 28px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 2px dashed var(--border-soft);
+    }
+
+    .section-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--primary-light);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .section-icon.herb {
+      background: var(--herb-light);
+      color: var(--herb);
+      border-color: var(--herb-border);
+    }
+
+    .section-icon.crust {
+      background: var(--crust-light);
+      color: var(--crust);
+      border-color: var(--crust-border);
+    }
+
+    .section-title {
+      font-size: clamp(21px, 3vw, 25px);
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 22px 0 10px;
+    }
+
+    h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 16px 0 6px;
+    }
+
+    p {
+      margin-bottom: 13px;
+    }
+
+    ul.clean-list {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: var(--primary-hover);
+    }
+
+    /* Callouts */
+    .highlight-box {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+
+    .highlight-box.herb {
+      border-left-color: var(--herb);
+      background: #F4FAF4;
+      border-color: var(--herb-border);
+    }
+
+    .highlight-box.crust {
+      border-left-color: var(--crust);
+      background: #FFF9EC;
+      border-color: var(--crust-border);
+    }
+
+    /* Feature grid */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .feature-item {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+    }
+
+    .feature-item-title {
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .feature-item p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    /* Play Store Listing Blocks & Copy Helpers */
+    .lang-tabs {
+      display: inline-flex;
+      gap: 8px;
+      background: var(--bg-card-alt);
+      padding: 6px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      margin-bottom: 18px;
+    }
+
+    .lang-tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-body);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .lang-tab-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(217, 65, 43, 0.25);
+    }
+
+    .copy-block {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin: 12px 0 18px;
+    }
+
+    .copy-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border-soft);
+    }
+
+    .copy-label {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--text-muted);
+    }
+
+    .copy-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .char-count {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--herb-light);
+      color: #276E33;
+      border: 1px solid var(--herb-border);
+    }
+
+    .char-count.over {
+      background: var(--primary-light);
+      color: var(--primary-hover);
+      border-color: var(--primary-border);
+    }
+
+    .copy-btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-card);
+      background: var(--bg-card);
+      color: var(--text-main);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--crust-light);
+      border-color: var(--crust);
+    }
+
+    .copy-btn.done {
+      background: var(--herb);
+      color: #FFFFFF;
+      border-color: var(--herb);
+    }
+
+    .store-quote {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .full-desc-text {
+      font-size: 15px;
+      line-height: 1.68;
+      color: var(--text-body);
+    }
+
+    .full-desc-text p:last-child,
+    .full-desc-text ul:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Tables */
+    .table-responsive {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      margin: 16px 0;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      font-size: 14px;
+      text-align: left;
+    }
+
+    th {
+      background: #F6F1E4;
+      color: var(--text-main);
+      font-weight: 800;
+      padding: 13px 15px;
+      border-bottom: 2px solid var(--border-soft);
+    }
+
+    td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background: var(--bg-card-alt);
+    }
+
+    td:first-child code {
+      word-break: normal;
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 680px) {
+      td:first-child {
+        min-width: 245px;
+      }
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: #F3EAD9;
+      color: #8E2C1A;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-weight: 700;
+      overflow-wrap: break-word;
+    }
+
+    .tag-source {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-top: 4px;
+    }
+
+    .tag-app {
+      background: var(--herb-light);
+      color: #276E33;
+      border: 1px solid var(--herb-border);
+    }
+
+    .tag-sdk {
+      background: var(--crust-light);
+      color: #965B0E;
+      border: 1px solid var(--crust-border);
+    }
+
+    /* Deletion Steps */
+    .steps-container {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .step-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 15px 17px;
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-title {
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    /* Contact */
+    .contact-card {
+      background: linear-gradient(135deg, #FFF7E8 0%, #FDECE9 100%);
+      border: 2px solid var(--primary-border);
+      border-radius: var(--radius-xl);
+      padding: 32px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 30px;
+    }
+
+    .contact-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .contact-text {
+      max-width: 600px;
+      margin: 0 auto 18px;
+      color: var(--text-body);
+    }
+
+    .btn-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(217, 65, 43, 0.35);
+      transition: all 0.2s ease;
+    }
+
+    .btn-email:hover {
+      background: var(--primary-hover);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(217, 65, 43, 0.45);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-card);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 10px 56px;
+      }
+      .section-card {
+        padding: 22px 16px;
+      }
+      .hero-content {
+        padding: 18px 16px 24px;
+      }
+      .app-identity {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: -54px;
+      }
+      .app-meta {
+        width: 100%;
+        padding-top: 4px;
+      }
+      .app-meta-row, .tags-row, .top-badge-bar {
+        justify-content: center;
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+      .app-icon-img {
+        width: 92px;
+        height: 92px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Top Status Bar -->
+    <header class="top-badge-bar">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Hồ Sơ Chính Thức Cho Google Play Console</span>
+      </div>
+      <div class="version-tag">
+        Hiệu lực: 29/11/2026 &bull; Phiên bản 1.0.0
+      </div>
+    </header>
+
+    <!-- Hero Section using feature-image.png & playstore-app-icon.png -->
+    <div class="hero-card">
+      <div class="hero-banner-wrap">
+        <img class="hero-banner-img" src="feature-image.png" alt="Ảnh bìa Tiệm Bánh Mì – Tiệm bánh mì cùng quầy nhân, Bếp thử và Sổ công thức" width="1024" height="500">
+      </div>
+
+      <div class="hero-content">
+        <div class="app-identity">
+          <img class="app-icon-img" src="playstore-app-icon.png" alt="Icon ứng dụng Tiệm Bánh Mì" width="512" height="512">
+          <div class="app-meta">
+            <h1 class="app-title">Tiệm Bánh Mì &ndash; Banh Mi Shop</h1>
+            <div class="app-meta-row">
+              <span class="app-package">cm.mt.banhmi</span>
+              <span class="app-dev-chip">MT Games &bull; Đỗ Minh Thắng</span>
+            </div>
+            <p class="app-lead">Game mô phỏng kinh doanh tiệm bánh mì Việt Nam thư giãn &ndash; ghép nhân mở khoá 36 công thức qua 8 vùng miền, 100% chơi offline.</p>
+          </div>
+        </div>
+
+        <div class="tags-row">
+          <span class="badge chili">🥖 8 Quầy Nhân Bánh Mì</span>
+          <span class="badge herb">📖 Bếp Thử &amp; 36 Công Thức</span>
+          <span class="badge crust">🛵 Lên Đường Qua 8 Vùng</span>
+          <span class="badge">📴 Chơi Offline 100%</span>
+          <span class="badge">🌐 Song Ngữ VI / EN</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Navigation -->
+    <nav class="quick-nav" aria-label="Điều hướng nhanh">
+      <div class="quick-nav-title">Mục lục trang</div>
+      <div class="quick-nav-links">
+        <a href="#about">1. Giới thiệu ứng dụng</a>
+        <a href="#store-listing">2. Mô tả Google Play (VI / EN)</a>
+        <a href="#privacy-policy">3. Chính sách bảo mật</a>
+        <a href="#permissions">4. Quyền ứng dụng &amp; SDK</a>
+        <a href="#third-party">5. SDK bên thứ 3</a>
+        <a href="#data-management">6. Thu thập, Sử dụng &amp; Xóa dữ liệu</a>
+        <a href="#children">7. Trẻ em</a>
+        <a href="#contact">8. Liên hệ Dev</a>
+      </div>
+    </nav>
+
+    <!-- SECTION 1: ABOUT APP -->
+    <section id="about" class="section-card">
+      <div class="section-header">
+        <div class="section-icon">🥖</div>
+        <div>
+          <h2 class="section-title">1. Giới Thiệu Ứng Dụng</h2>
+          <div class="section-sub">Tổng quan trò chơi Tiệm Bánh Mì (<code>cm.mt.banhmi</code>)</div>
+        </div>
+      </div>
+
+      <p><strong>Tiệm Bánh Mì</strong> (tên tiếng Anh: <em>Banh Mi Shop: Idle Tycoon</em>, mã gói <code>cm.mt.banhmi</code>) là trò chơi mô phỏng kinh doanh nhẹ nhàng (idle tycoon) lấy cảm hứng từ ẩm thực đường phố Việt Nam. Người chơi quản lý 8 quầy nhân quen thuộc, tuyển dụng đội ngũ nhân viên chibi tự động nướng bánh, thử nghiệm ghép nguyên liệu trong <strong>Bếp thử</strong> để sưu tầm 36 công thức trong <strong>Sổ công thức</strong> và lên đường mở rộng tiệm qua 8 vùng đất từ Sài Gòn tới An Giang.</p>
+
+      <div class="feature-grid">
+        <div class="feature-item">
+          <div class="feature-item-title">📴 Chơi hoàn toàn Offline</div>
+          <p>Không yêu cầu mạng Wi-Fi/4G hay máy chủ từ xa. Thu nhập vắng mặt được tính tự động ngay khi bạn mở lại game.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item-title">🧪 Bếp Thử &amp; Sổ Công Thức</div>
+          <p>Ghép 2&ndash;3 nguyên liệu từ nhân chính và đặc sản vùng miền để tìm ra 36 công thức chuẩn vị, nhân doanh thu toàn tiệm.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item-title">🔒 Không Tài Khoản, Không Theo Dõi</div>
+          <p>Không đăng nhập, không đọc danh bạ, không xin quyền vị trí GPS. Tiến trình chơi được lưu cục bộ an toàn trên máy.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item-title">💎 Quảng Cáo Tiết Chế &amp; IAP 1 Lần</div>
+          <p>Hỗ trợ gói mua một lần <strong>Bỏ quảng cáo</strong> (<code>remove_ads</code>) qua Google Play để nhận ngay thưởng mà không cần xem quảng cáo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: GOOGLE PLAY STORE LISTING -->
+    <section id="store-listing" class="section-card">
+      <div class="section-header">
+        <div class="section-icon crust">📱</div>
+        <div>
+          <h2 class="section-title">2. Mô Tả Chuẩn Google Play Store (VI &amp; EN)</h2>
+          <div class="section-sub">Tuân thủ giới hạn ký tự &amp; chính sách siêu dữ liệu Google Play (Title &le; 30, Short &le; 80, Full &le; 4000)</div>
+        </div>
+      </div>
+
+      <div class="lang-tabs" role="tablist" aria-label="Ngôn ngữ mô tả Google Play">
+        <button type="button" class="lang-tab-btn" role="tab" aria-selected="true" data-target="listing-vi">🇻🇳 Tiếng Việt (Mặc định)</button>
+        <button type="button" class="lang-tab-btn" role="tab" aria-selected="false" data-target="listing-en">🇬🇧 English (US)</button>
+      </div>
+
+      <!-- VI LISTING -->
+      <div id="listing-vi" class="listing-pane">
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-label">App Name / Tiêu đề (VI)</span>
+            <div class="copy-actions">
+              <span class="char-count" data-max="30">29 / 30 ký tự</span>
+              <button type="button" class="copy-btn">Sao chép</button>
+            </div>
+          </div>
+          <p class="store-quote copy-text">Tiệm Bánh Mì: Game Kinh Doanh</p>
+        </div>
+
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-label">Short Description / Mô tả ngắn (VI)</span>
+            <div class="copy-actions">
+              <span class="char-count" data-max="80">69 / 80 ký tự</span>
+              <button type="button" class="copy-btn">Sao chép</button>
+            </div>
+          </div>
+          <p class="store-quote copy-text">Mở tiệm bánh mì, ghép nhân tìm công thức khắp Việt Nam. Chơi offline!</p>
+        </div>
+
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-label">Full Description / Mô tả dài (VI)</span>
+            <div class="copy-actions">
+              <span class="char-count" data-max="4000">&le; 4000 ký tự</span>
+              <button type="button" class="copy-btn">Sao chép</button>
+            </div>
+          </div>
+          <div class="full-desc-text copy-text">
+            <p><strong>Tiệm Bánh Mì: Game Kinh Doanh</strong> là game bánh mì Việt Nam phong cách ấm áp, dễ chơi dành cho người yêu thích thể loại game nấu ăn và game kinh doanh tycoon thư giãn, chơi offline mọi lúc.</p>
+            <p>Từ một xe bánh mì nhỏ đầu hẻm ở Sài Gòn, bạn sẽ tự tay nướng từng ổ bánh giòn rụm, mở rộng đủ 8 quầy nhân hấp dẫn, thử nghiệm công thức mới trong Bếp thử và đưa hương vị bánh mì Việt Nam đi khắp mọi miền!</p>
+            <p>🥖 <strong>8 QUẦY NHÂN TRUYỀN THỐNG</strong><br>
+            &bull; Chạm nướng và nâng cấp từng quầy: Trứng, Pate, Chả lụa, Thịt nướng, Xíu mại, Heo quay, Chả cá và Bò.<br>
+            &bull; Đạt các mốc cấp độ để tăng tốc độ nướng và bội số doanh thu theo từng mẻ bánh.</p>
+            <p>📖 <strong>GHÉP NHÂN Ở BẾP THỬ &ndash; SƯU TẦM 36 CÔNG THỨC</strong><br>
+            &bull; Đọc gợi ý trong Sổ công thức, kết hợp 2&ndash;3 nguyên liệu ở Bếp thử để tìm ra các món quen thuộc như Bánh mì ốp la, Bánh mì pate bơ, Bánh mì chả lụa, Bánh mì xíu mại Đà Lạt, Bánh mì Hội An hay Bánh mì nướng muối ớt.<br>
+            &bull; Mỗi công thức mới giúp tăng +50% doanh thu cho quầy nhân chính tương ứng và cộng thưởng Tem đổi quà; đủ công thức một vùng nhân x1,5 doanh thu cả tiệm.<br>
+            &bull; Hỗ trợ báo gợi ý nguyên liệu gần giống khi nướng trượt và mở gợi ý bằng Tem.</p>
+            <p>👩‍🍳 <strong>ĐỘI NGŨ NHÂN VIÊN CHIBI TỰ NƯỚNG OFFLINE</strong><br>
+            &bull; Tuyển Bé Thơm, Anh Lộc, Chị Hạnh, Cu Đức, Cô Hoa, Anh Phát, Bé Gạo và Bác Bảy để tự động vận hành từng quầy.<br>
+            &bull; Nhân viên vẫn chăm chỉ nướng bánh kiếm tiền ngay cả khi bạn tắt game (thu nhập vắng mặt tối đa đến 12 giờ khi nâng cấp bằng Tem).</p>
+            <p>🛵 <strong>LÊN ĐƯỜNG KHÁM PHÁ 8 VÙNG MIỀN</strong><br>
+            &bull; Tích luỹ Danh tiếng để Lên đường mở lần lượt 8 vùng: Sài Gòn, Hải Phòng, Đà Lạt, Hội An, Hà Nội, Nha Trang, Miền Tây và An Giang.<br>
+            &bull; Mỗi vùng mang theo nguyên liệu mới, công thức đặc trưng, nhân viên trung thành miễn phí từ đầu lượt và vẫn giữ nguyên Sổ công thức, Tem cùng Kỷ niệm đã đạt được.</p>
+            <p>🎁 <strong>ĐƠN ĐẶT BÁNH, KHÁCH DU LỊCH &amp; MÙA LỄ HỘI</strong><br>
+            &bull; Quà đăng nhập 7 ngày, 3 đơn đặt bánh mỗi ngày và những đoàn khách du lịch ghé thăm giúp bạn kiếm thêm Tem và tiền mặt.<br>
+            &bull; Hoạt động theo mùa vào dịp Giáng Sinh và Tết Nguyên Đán với món bánh mì lễ hội, đơn sự kiện và Kỷ niệm vĩnh viễn.</p>
+            <p>✨ <strong>TÍNH NĂNG TIỆN LỢI</strong><br>
+            &bull; Chơi offline hoàn toàn, không cần đăng ký tài khoản.<br>
+            &bull; Hỗ trợ song ngữ Tiếng Việt &amp; Tiếng Anh trong phần Cài đặt.<br>
+            &bull; Nhẹ máy, không tốn pin, tự động lưu tiến trình an toàn trên thiết bị.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- EN LISTING -->
+      <div id="listing-en" class="listing-pane" hidden>
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-label">App Title (EN-US)</span>
+            <div class="copy-actions">
+              <span class="char-count" data-max="30">25 / 30 chars</span>
+              <button type="button" class="copy-btn">Copy</button>
+            </div>
+          </div>
+          <p class="store-quote copy-text">Banh Mi Shop: Idle Tycoon</p>
+        </div>
+
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-label">Short Description (EN-US)</span>
+            <div class="copy-actions">
+              <span class="char-count" data-max="80">78 / 80 chars</span>
+              <button type="button" class="copy-btn">Copy</button>
+            </div>
+          </div>
+          <p class="store-quote copy-text">Run a Vietnamese banh mi shop and discover recipes from every region. Offline!</p>
+        </div>
+
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-label">Full Description (EN-US)</span>
+            <div class="copy-actions">
+              <span class="char-count" data-max="4000">&le; 4000 chars</span>
+              <button type="button" class="copy-btn">Copy</button>
+            </div>
+          </div>
+          <div class="full-desc-text copy-text">
+            <p>Welcome to <strong>Banh Mi Shop: Idle Tycoon</strong> &ndash; a cozy Vietnamese sandwich idle tycoon and cooking game you can play completely offline!</p>
+            <p>Start with a humble street banh mi cart in Saigon, level up 8 classic filling counters, experiment in your Test Kitchen to fill your Recipe Book, and take your shop on the road across 8 regions of Vietnam.</p>
+            <p>🥖 <strong>8 CLASSIC FILLING COUNTERS</strong><br>
+            &bull; Tap to bake and upgrade 8 signature stations: Egg, Pâté, Pork roll, Grilled pork, Meatballs, Roast pork, Fish cake, and Beef.<br>
+            &bull; Hit level milestones to boost baking speed and multiply batch revenue.</p>
+            <p>📖 <strong>TEST KITCHEN &amp; 36-DISH RECIPE COLLECTION</strong><br>
+            &bull; Follow clues in your Recipe Book and combine 2&ndash;3 ingredients in the Test Kitchen using regenerating test loaves.<br>
+            &bull; Unlock regional specialties from Fried egg banh mi and Pâté &amp; butter banh mi to Da Lat meatball banh mi, Hoi An banh mi, and Chili-salt grilled banh mi.<br>
+            &bull; Each discovered recipe boosts its matching counter by +50% and earns Stamps; completing a region multiplies whole-shop earnings by x1.5!</p>
+            <p>👩‍🍳 <strong>CUTE STAFF WHO BAKE WHILE YOU ARE AWAY</strong><br>
+            &bull; Hire cheerful staff members to automate every counter.<br>
+            &bull; Your shop keeps earning offline cash cleanly for hours even when your phone is closed.</p>
+            <p>🛵 <strong>HIT THE ROAD ACROSS 8 REGIONS</strong><br>
+            &bull; Prestige for Fame to unlock Saigon, Hai Phong, Da Lat, Hoi An, Hanoi, Nha Trang, Mekong Delta, and An Giang.<br>
+            &bull; Keep your Recipe Book, Stamps, Keepsakes, and loyal staff across runs.</p>
+            <p>🎁 <strong>DAILY ORDERS, TOURISTS &amp; SEASONAL EVENTS</strong><br>
+            &bull; Complete 3 daily bread orders, claim 7-day login rewards, serve hungry tourists, and collect festive keepsakes during Christmas and Tết.<br>
+            &bull; 100% offline play, bilingual English / Vietnamese toggle in Settings, no account required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: APP PRIVACY POLICY -->
+    <section id="privacy-policy" class="section-card">
+      <div class="section-header">
+        <div class="section-icon herb">🛡️</div>
+        <div>
+          <h2 class="section-title">3. Chính Sách Bảo Mật (App Privacy Policy)</h2>
+          <div class="section-sub">Cập nhật lần cuối &amp; có hiệu lực từ ngày 29/11/2026</div>
+        </div>
+      </div>
+
+      <p>Chính sách bảo mật này mô tả minh bạch cách nhà phát triển <strong>MT Games</strong> (đại diện: <strong>Đỗ Minh Thắng</strong>) xử lý thông tin liên quan đến ứng dụng di động <strong>Tiệm Bánh Mì</strong> (<em>Banh Mi Shop: Idle Tycoon</em>, mã gói <code>cm.mt.banhmi</code>) trên nền tảng Android / Google Play.</p>
+
+      <p>Bằng việc cài đặt và sử dụng ứng dụng, bạn đồng ý với các mô tả trong Chính sách bảo mật này. Chúng tôi xây dựng trò chơi theo nguyên tắc <strong>tối giản dữ liệu (data minimization)</strong> và tuân thủ đầy đủ <em>Chính sách Chương trình Nhà phát triển của Google Play</em>, <em>GDPR</em> (EEA/UK/Thuỵ Sĩ) cũng như quy định bảo vệ trẻ em.</p>
+
+      <div class="highlight-box herb">
+        <p style="margin:0; font-weight:800; color:var(--text-main);">Cam kết cốt lõi của MT Games: Ứng dụng KHÔNG yêu cầu tạo tài khoản hay đăng nhập, KHÔNG thu thập tên, email, số điện thoại, danh bạ hay vị trí GPS, và KHÔNG vận hành máy chủ riêng lưu dữ liệu người chơi.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PERMISSIONS -->
+    <section id="permissions" class="section-card">
+      <div class="section-header">
+        <div class="section-icon">🔑</div>
+        <div>
+          <h2 class="section-title">4. Đầy Đủ Quyền Ứng Dụng Yêu Cầu (App &amp; Third-Party SDK Permissions)</h2>
+          <div class="section-sub">Đối chiếu trực tiếp từ <code>AndroidManifest.xml</code> khi đóng gói APK / AAB (<code>cm.mt.banhmi</code>)</div>
+        </div>
+      </div>
+
+      <p>Bảng dưới đây liệt kê <strong>toàn bộ</strong> quyền Android có mặt trong gói cài đặt <code>cm.mt.banhmi</code>, bao gồm cả quyền do ứng dụng khai báo và quyền do các SDK bên thứ ba của Google (AdMob, UMP, Play Billing, AndroidX WorkManager) tự động hợp nhất khi biên dịch:</p>
+
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Tên quyền Android (Manifest)</th>
+              <th>Nguồn khai báo</th>
+              <th>Mục đích sử dụng thực tế</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code></td>
+              <td>Ứng dụng &amp; Google SDK<br><span class="tag-source tag-app">App + SDK</span></td>
+              <td>Tải quảng cáo AdMob (khi có mạng), hiển thị biểu mẫu đồng ý UMP (EEA/UK/CH), mở liên kết Chính sách bảo mật/Play Store khi người dùng bấm, và xác thực giao dịch Google Play IAP. Trò chơi vẫn chơi được hoàn toàn khi tắt mạng.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+              <td>Ứng dụng &amp; Google SDK<br><span class="tag-source tag-app">App + SDK</span></td>
+              <td>Kiểm tra thiết bị có kết nối mạng (Wi-Fi/Di động) hay đang offline để tránh tải quảng cáo dư thừa, giúp tiết kiệm pin và dữ liệu di động.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.VIBRATE</code></td>
+              <td>Ứng dụng<br><span class="tag-source tag-app">App</span></td>
+              <td>Tạo phản hồi rung nhẹ (30 ms) khi nhận thưởng hoặc mở khoá quầy. Người chơi có thể tắt hoàn toàn trong mục <strong>Cài đặt → Rung</strong>.</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code><br><code>android.permission.AD_ID</code></td>
+              <td>Google Mobile Ads SDK (AdMob)<br><span class="tag-source tag-sdk">SDK Bên thứ 3</span></td>
+              <td>Cho phép SDK Google AdMob truy cập Mã định danh quảng cáo (Google Advertising ID) trên Android 13+ để phân phát quảng cáo phù hợp, giới hạn tần suất và phát hiện gian lận quảng cáo.</td>
+            </tr>
+            <tr>
+              <td><code>com.android.vending.BILLING</code></td>
+              <td>Google Play Billing SDK (v3.3.0)<br><span class="tag-source tag-sdk">SDK Bên thứ 3</span></td>
+              <td>Kết nối cổng thanh toán chính thức của Google Play để xử lý gói mua một lần <strong>Bỏ quảng cáo</strong> (<code>remove_ads</code>) và tính năng <strong>Khôi phục mua hàng</strong>.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.READ_BASIC_PHONE_STATE</code></td>
+              <td>Google Mobile Ads / WorkManager SDK<br><span class="tag-source tag-sdk">SDK Bên thứ 3</span></td>
+              <td>Quyền không nhạy cảm được Google Play Services / WorkManager gộp tự động để kiểm tra loại kết nối mạng cơ bản trên Android 12+ nhằm lập lịch tải quảng cáo. Ứng dụng <strong>không</strong> đọc số điện thoại, IMEI hay nhật ký cuộc gọi.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.WAKE_LOCK</code><br><code>android.permission.FOREGROUND_SERVICE</code></td>
+              <td>AndroidX WorkManager (gộp từ AdMob SDK)<br><span class="tag-source tag-sdk">SDK Bên thứ 3</span></td>
+              <td>Quyền hệ thống do thư viện nền <code>androidx.work</code> đi kèm Google Mobile Ads SDK khai báo chuẩn để hoàn tất tác vụ khởi tạo/đồng bộ quảng cáo an toàn trên Android. Ứng dụng game không tự chạy dịch vụ ngầm hay thu thập dữ liệu khi tắt app.</td>
+            </tr>
+            <tr>
+              <td><code>cm.mt.banhmi.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td>
+              <td>AndroidX Core<br><span class="tag-source tag-sdk">SDK Hệ thống</span></td>
+              <td>Quyền nội bộ mức chữ ký riêng (signature permission) do AndroidX tự sinh để bảo vệ broadcast receiver nội bộ của ứng dụng khỏi app bên ngoài.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="highlight-box crust">
+        <p style="margin:0; font-size:14.5px;"><strong>Quyền ứng dụng TUYỆT ĐỐI KHÔNG yêu cầu:</strong> Vị trí chính xác/tương đối (GPS), Máy ảnh (Camera), Micro (Audio), Danh bạ (Contacts), Tin nhắn/Cuộc gọi (SMS/Call Log), Bộ nhớ ngoài / Thư viện ảnh công cộng, Cảm biến sức khoẻ hay Tài khoản hệ thống.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 5: THIRD PARTY SDK -->
+    <section id="third-party" class="section-card">
+      <div class="section-header">
+        <div class="section-icon crust">🧩</div>
+        <div>
+          <h2 class="section-title">5. Các SDK Bên Thứ Ba Được Tích Hợp</h2>
+          <div class="section-sub">Chỉ dùng các thư viện chính thức của Google; không gắn Firebase Analytics hay mạng quảng cáo ngoài</div>
+        </div>
+      </div>
+
+      <h3>1. Google Mobile Ads SDK (AdMob 5.1.0) &amp; Google UMP SDK</h3>
+      <p>Ứng dụng hiển thị 3 dạng quảng cáo kiểm soát chặt chẽ: (1) Banner ở chân màn hình menu chính, (2) Quảng cáo xen kẽ (Interstitial) có giới hạn tần suất (tối thiểu cách nhau 240 giây, không hiện trong 60 giây đầu, chỉ sau khi đóng một số màn phụ — không bao giờ hiện khi mở app hay khi đóng Sổ công thức / Bếp thử), và (3) Video có thưởng (Rewarded) chỉ chạy khi người chơi chủ động bấm nhận thưởng (Lò nóng, x2 thu nhập vắng mặt, x2 quà đăng nhập/đơn đặt bánh, khách du lịch, nhận Tem, gợi ý Sổ công thức, thêm 3 ổ bánh thử).</p>
+      <ul class="clean-list">
+        <li><strong>Dữ liệu Google AdMob có thể xử lý tự động:</strong> Mã định danh quảng cáo (Advertising ID), địa chỉ IP ước tính khu vực chung (thành phố/quốc gia — không phải GPS), thông tin thiết bị (kiểu máy, phiên bản Android, ngôn ngữ hiển thị), lượt xem/chạm quảng cáo và nhật ký chẩn đoán/lỗi kỹ thuật của SDK.</li>
+        <li><strong>Quyền chọn đồng ý UMP (GDPR):</strong> Người chơi tại Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh (UK) và Thuỵ Sĩ được hiển thị hộp thoại UMP khi lần đầu vào game để đồng ý hoặc từ chối quảng cáo cá nhân hoá, và luôn đổi lại được ở <strong>Cài đặt → Tuỳ chọn quảng cáo (GDPR)</strong>.</li>
+        <li><strong>Liên kết chính thức của Google:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách quyền riêng tư của Google</a> &bull; <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cách Google sử dụng thông tin từ các ứng dụng</a> &bull; <a href="https://support.google.com/admob/answer/10787117" target="_blank" rel="noopener">AdMob Data Disclosure cho Play Console</a>.</li>
+      </ul>
+
+      <h3>2. Google Play Billing Library (In-App Purchase)</h3>
+      <p>Ứng dụng cung cấp duy nhất một gói mua hàng trong ứng dụng (IAP) không tiêu hao là <strong>Bỏ quảng cáo</strong> (<code>remove_ads</code>):</p>
+      <ul class="clean-list">
+        <li>Mọi thông tin thẻ thanh toán, ví điện tử và hoá đơn đều được hệ thống <strong>Google Play</strong> xử lý trực tiếp theo chuẩn bảo mật thanh toán của Google.</li>
+        <li>Nhà phát triển chỉ nhận được trạng thái sở hữu gói (token/entitlement xác nhận đã mua hoặc hoàn tiền) để tắt quảng cáo trong game và hỗ trợ nút <strong>Khôi phục mua hàng</strong> khi đổi máy hoặc cài lại.</li>
+        <li>Xem thêm: <a href="https://play.google.com/intl/vi/about/play-terms/" target="_blank" rel="noopener">Điều khoản dịch vụ Google Play</a>.</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 6: DATA COLLECTION, USE, RETENTION & DELETION -->
+    <section id="data-management" class="section-card">
+      <div class="section-header">
+        <div class="section-icon herb">📊</div>
+        <div>
+          <h2 class="section-title">6. Chính Sách Thu Thập, Sử Dụng &amp; Xóa Dữ Liệu</h2>
+          <div class="section-sub">Khớp hoàn toàn với khai báo Google Play Data Safety của <code>cm.mt.banhmi</code></div>
+        </div>
+      </div>
+
+      <h3>6.1. Bảng khai báo thu thập &amp; chia sẻ dữ liệu (Data Safety)</h3>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Loại dữ liệu</th>
+              <th>Thu thập?</th>
+              <th>Chia sẻ?</th>
+              <th>Mục đích xử lý</th>
+              <th>Bắt buộc &amp; Mã hoá</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Device or other IDs</strong><br><small>Advertising ID (Mã định danh quảng cáo)</small></td>
+              <td>Có (qua SDK AdMob)</td>
+              <td>Có (với Google)</td>
+              <td>Quảng cáo / tiếp thị (Advertising or marketing), Phân tích &amp; chống gian lận (Analytics)</td>
+              <td>Bắt buộc khi chạy SDK<br>Mã hoá TLS/HTTPS khi truyền</td>
+            </tr>
+            <tr>
+              <td><strong>App activity</strong><br><small>App interactions (Tương tác hiển thị/nhấn quảng cáo)</small></td>
+              <td>Có (qua SDK AdMob)</td>
+              <td>Có (với Google)</td>
+              <td>Quảng cáo / tiếp thị, Phân tích hiệu suất SDK</td>
+              <td>Bắt buộc khi chạy SDK<br>Mã hoá TLS/HTTPS khi truyền</td>
+            </tr>
+            <tr>
+              <td><strong>App info and performance</strong><br><small>Crash logs, Diagnostics (Nhật ký lỗi kỹ thuật)</small></td>
+              <td>Có (qua SDK AdMob)</td>
+              <td>Không chia sẻ bên khác</td>
+              <td>Phân tích chẩn đoán &amp; cải thiện độ ổn định ứng dụng (Analytics)</td>
+              <td>Bắt buộc khi chạy SDK<br>Mã hoá TLS/HTTPS khi truyền</td>
+            </tr>
+            <tr>
+              <td><strong>Dữ liệu lưu game cục bộ</strong><br><small>Tiền, 8 quầy, Sổ công thức, Tem, Danh tiếng, Cài đặt</small></td>
+              <td>Không thu thập về máy chủ (Chỉ lưu trên máy)</td>
+              <td>Không chia sẻ</td>
+              <td>Lưu giữ và khôi phục tiến trình chơi game offline của bạn</td>
+              <td>Lưu trong sandbox riêng của app (<code>allowBackup=false</code>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>6.2. Mục đích sử dụng, lưu giữ &amp; bảo mật dữ liệu</h3>
+      <ul class="clean-list">
+        <li><strong>Phục vụ trải nghiệm game:</strong> Dữ liệu tiến trình (<code>banhmi.state</code>, ngôn ngữ VI/EN, âm thanh/rung, trạng thái đã mua gói Bỏ quảng cáo) chỉ nằm trong thư mục lưu trữ riêng tư nội bộ của ứng dụng trên Android để tải lại màn chơi ngay cả khi offline. Ứng dụng thiết lập <code>android:allowBackup="false"</code> nên không tự động tải tệp save lên bản sao lưu đám mây.</li>
+        <li><strong>Hiển thị &amp; cá nhân hoá quảng cáo có kiểm soát:</strong> SDK Google AdMob dùng các tín hiệu nêu trên để phân phối quảng cáo phù hợp, đo lường hiệu quả và giới hạn lặp lại quảng cáo. Khi người dùng mua <strong>Bỏ quảng cáo</strong>, ứng dụng không tải và không hiển thị quảng cáo nữa.</li>
+        <li><strong>Không bán dữ liệu:</strong> MT Games cam kết <strong>không</strong> bán, cho thuê hay trao đổi dữ liệu người dùng với bất kỳ nhà môi giới dữ liệu nào.</li>
+        <li><strong>Thời gian lưu giữ:</strong> Tệp lưu trên máy tồn tại cho tới khi bạn chủ động xoá hoặc gỡ app. Dữ liệu kỹ thuật/quảng cáo do Google xử lý tuân theo <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener">chính sách lưu giữ dữ liệu của Google</a>.</li>
+      </ul>
+
+      <h3>6.3. Chính sách &amp; hướng dẫn XÓA DỮ LIỆU (Data Deletion)</h3>
+      <p>Do <strong>Tiệm Bánh Mì</strong> không tạo tài khoản người dùng và MT Games <strong>không lưu trữ bản sao dữ liệu cá nhân hay file save nào trên máy chủ</strong>, bạn có toàn quyền tự xoá dữ liệu ngay trên thiết bị hoặc qua các công cụ của Google:</p>
+
+      <div class="steps-container">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div>
+            <div class="step-title">Xoá tiến trình chơi trực tiếp trong ứng dụng hoặc trên Android</div>
+            <p style="margin:0; font-size:14.5px;">&bull; <strong>Trong game:</strong> Mở biểu tượng <strong>⚙ Cài đặt → Xoá tiến trình chơi</strong> (nhấn xác nhận 2 lần) để đưa toàn bộ tiến trình chơi về trạng thái ban đầu.<br>
+            &bull; <strong>Qua hệ thống Android:</strong> Vào <strong>Cài đặt Android → Ứng dụng → Tiệm Bánh Mì → Lưu trữ (Storage) → Xoá dữ liệu (Clear Data)</strong> hoặc gỡ cài đặt (Uninstall) ứng dụng để xoá sạch mọi tệp cục bộ.</p>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div>
+            <div class="step-title">Đặt lại hoặc Xoá Mã định danh quảng cáo (Advertising ID)</div>
+            <p style="margin:0; font-size:14.5px;">Vào <strong>Cài đặt Android → Google → Quảng cáo (Ads)</strong> (hoặc <em>Cài đặt → Quyền riêng tư → Quảng cáo</em> tuỳ dòng máy), chọn <strong>Đặt lại mã định danh quảng cáo</strong> hoặc <strong>Xoá mã định danh quảng cáo</strong> để ngắt liên kết dữ liệu quảng cáo với thiết bị.</p>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div>
+            <div class="step-title">Quản lý tuỳ chọn UMP (GDPR) &amp; dữ liệu tài khoản Google</div>
+            <p style="margin:0; font-size:14.5px;">Nếu đang ở EEA/UK/Thuỵ Sĩ, mở <strong>⚙ Cài đặt → Tuỳ chọn quảng cáo (GDPR)</strong> trong game để tắt quảng cáo cá nhân hoá. Bạn cũng có thể quản lý hoặc xoá dữ liệu hoạt động quảng cáo gắn với tài khoản Google tại <a href="https://myactivity.google.com/" target="_blank" rel="noopener">Google My Activity</a> và <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google My Ad Center</a>.</p>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <div>
+            <div class="step-title">Gửi yêu cầu hỗ trợ / xác nhận xoá dữ liệu cho Nhà phát triển</div>
+            <p style="margin:0; font-size:14.5px;">Mọi thắc mắc về dữ liệu hoặc yêu cầu xác minh không còn lưu giữ dữ liệu, vui lòng gửi email tới <a href="mailto:minhthang0792@gmail.com">minhthang0792@gmail.com</a> (ghi kèm mã gói <code>cm.mt.banhmi</code>). Chúng tôi phản hồi trong vòng 48 giờ làm việc (tối đa 30 ngày).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box crust">
+        <p style="margin:0; font-size:14.5px;"><strong>Lưu ý khi xoá dữ liệu:</strong> Sau khi xoá dữ liệu game hoặc gỡ app, tiền mặt, cấp độ quầy, Sổ công thức, Tem và Danh tiếng sẽ mất vĩnh viễn và không thể khôi phục do game không lưu đám mây. Riêng gói <strong>Bỏ quảng cáo</strong> đã thanh toán vẫn được khôi phục lại qua nút <strong>Khôi phục mua hàng</strong> trong Cài đặt khi dùng đúng tài khoản Google Play đã mua.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CHILDREN & UPDATES -->
+    <section id="children" class="section-card">
+      <div class="section-header">
+        <div class="section-icon">👶</div>
+        <div>
+          <h2 class="section-title">7. Quyền Riêng Tư Của Trẻ Em &amp; Cập Nhật Chính Sách</h2>
+        </div>
+      </div>
+
+      <h3>Quyền riêng tư của trẻ em (Children's Privacy)</h3>
+      <p>Mặc dù nội dung game lành mạnh, trò chơi <strong>Tiệm Bánh Mì</strong> <strong>không hướng tới đối tượng trẻ em dưới 13 tuổi</strong> (hoặc độ tuổi tối thiểu tương đương theo luật từng quốc gia) và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em dưới 13 tuổi.</p>
+      <p>Nếu phụ huynh hoặc người giám hộ phát hiện trẻ đã cung cấp dữ liệu cá nhân thông qua dịch vụ bên thứ ba khi dùng ứng dụng, vui lòng gửi email cho chúng tôi tại <a href="mailto:minhthang0792@gmail.com">minhthang0792@gmail.com</a> để được hướng dẫn và hỗ trợ xử lý kịp thời.</p>
+
+      <h3>Thay đổi chính sách bảo mật</h3>
+      <p>Chúng tôi có thể cập nhật Chính sách bảo mật này khi bổ sung tính năng mới, nâng cấp SDK hoặc khi chính sách của Google Play thay đổi. Phiên bản mới nhất kèm ngày cập nhật luôn được công bố công khai tại địa chỉ: <a href="https://minhthang9911.github.io/cm-mt-banhmi/privacy-policy.html">https://minhthang9911.github.io/cm-mt-banhmi/privacy-policy.html</a>.</p>
+    </section>
+
+    <!-- SECTION 8: CONTACT -->
+    <section id="contact" class="contact-card">
+      <h2 class="contact-title">8. Liên Hệ Nhà Phát Triển (Developer Contact)</h2>
+      <p class="contact-text">Nếu bạn có câu hỏi về trò chơi <strong>Tiệm Bánh Mì</strong>, yêu cầu về quyền riêng tư hoặc muốn đóng góp ý kiến, vui lòng liên hệ trực tiếp với chúng tôi:</p>
+
+      <p style="margin-bottom: 20px;">
+        <strong>Đơn vị phát triển:</strong> MT Games<br>
+        <strong>Người chịu trách nhiệm:</strong> Đỗ Minh Thắng<br>
+        <strong>Mã gói Google Play:</strong> <code>cm.mt.banhmi</code><br>
+        <strong>Email hỗ trợ &amp; bảo mật:</strong> <a href="mailto:minhthang0792@gmail.com">minhthang0792@gmail.com</a>
+      </p>
+
+      <a class="btn-email" href="mailto:minhthang0792@gmail.com?subject=%5BTi%E1%BB%87m%20B%C3%A1nh%20M%C3%AC%5D%20Li%C3%AAn%20h%E1%BB%87%20Ch%C3%ADnh%20s%C3%A1ch%20b%E1%BA%A3o%20m%E1%BA%ADt%20%26%20H%E1%BB%97%20tr%E1%BB%A3">
+        ✉️ Gửi Email Cho Nhà Phát Triển
+      </a>
+    </section>
+
+    <footer>
+      <p>Tiệm Bánh Mì &bull; Banh Mi Shop: Idle Tycoon &bull; <code>cm.mt.banhmi</code></p>
+      <p style="margin-top:6px;">&copy; 2026 MT Games (minhthang0792@gmail.com). Trang thông tin công khai phục vụ Google Play Store.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var isVi = true;
+      function updateCounts() {
+        document.querySelectorAll('.copy-block').forEach(function (block) {
+          var textEl = block.querySelector('.copy-text');
+          var countEl = block.querySelector('.char-count');
+          if (!textEl || !countEl) return;
+          var max = parseInt(countEl.getAttribute('data-max'), 10);
+          var raw = textEl.innerText ? textEl.innerText.trim() : textEl.textContent.trim();
+          var len = Array.from(raw).length;
+          var isEnBlock = !!block.closest('#listing-en');
+          countEl.textContent = len + ' / ' + max + (isEnBlock ? ' chars' : ' ký tự');
+          countEl.classList.toggle('over', len > max);
+        });
+      }
+      updateCounts();
+
+      document.querySelectorAll('.copy-block').forEach(function (block) {
+        var textEl = block.querySelector('.copy-text');
+        var btn = block.querySelector('.copy-btn');
+        if (!textEl || !btn) return;
+        var origText = btn.textContent;
+        btn.addEventListener('click', function () {
+          var raw = textEl.innerText ? textEl.innerText.trim() : textEl.textContent.trim();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(raw).then(function () {
+              btn.textContent = block.closest('#listing-en') ? 'Copied ✓' : 'Đã chép ✓';
+              btn.classList.add('done');
+              setTimeout(function () {
+                btn.textContent = origText;
+                btn.classList.remove('done');
+              }, 1600);
+            }, function () {});
+          }
+        });
+      });
+
+      var tabs = document.querySelectorAll('.lang-tab-btn');
+      var panes = document.querySelectorAll('.listing-pane');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('data-target');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+          });
+          panes.forEach(function (p) {
+            p.hidden = p.id !== targetId;
+          });
+          updateCounts();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
